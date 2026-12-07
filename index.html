@@ -9,83 +9,83 @@
 </head>
 
 <body>
-    <header id="inicio">
+    <header id="home">
         <p>Altura cowork</p>
         <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#nosotros">Nosotros</a>
-            <a href="#espacios">Espacios</a>
-            <a href="#preguntas">Preguntas</a>
-            <a href="#opiniones">Opiniones</a>
-            <a href="">Precios</a>
+            <a href="#home">Inicio</a>
+            <a href="#about">Nosotros</a>
+            <a href="#spaces">Espacios</a>
+            <a href="#faq">Preguntas</a>
+            <a href="#testimonials">Opiniones</a>
+
         </nav>
     </header>
 
     <main>
 
         <section>
-            <h1>Espacios que impulsan a tu forma de trabajar</h1>
+            <h1>Espacios que impulsan tu forma de trabajar</h1>
             <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
                 sin preocuparse por nada más.</p>
-            <form class="contact-box" action="mailto:samuelperez200417@gmail.com" method="POST" enctype="text/plain">
-
-                <input type="email" name="correo" placeholder="tucorreo@ejemplo.com" required>
-                <button type="submit" class="btn-primary">
-                    Reservar visita <i class="bi bi-send-fill"></i>
+            <form action="#faq">
+                <label for="correo" class="form-label">Correo electrónico *</label>
+                <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required
+                    placeholder="tucorreo@ejemplo.com">
+                <button type="submit">
+                    Reservar visita
                 </button>
             </form>
+
         </section>
 
-        <section id="nosotros">
+        <section id="about">
             <span>Nosotros</span>
             <h2>Un lugar pensado para concentrarte y conectar</h2>
-            <p>enemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
+            <p>Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
                 origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
-            <a href="#espacios">Ver espacios</a>
-            <img src="assets/img/Oficina.jpeg" alt="Oficina con computadores y sillas">
+            <a href="#espacios">Ver espacios →</a>
+            <img src="assets/img/Oficinaoficial.png" alt="Oficina con computadores y sillas">
         </section>
 
-        <section id="espacios">
+        <section id="spaces">
             <span>Espacios</span>
             <h2>Planes para cada etapa de tu equipo</h2>
             <p>Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
 
-            <div class="timeline-container">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
+            <div>
+                <div>
+                    <div>
                         <strong>Escritorio flexible</strong>
-                        <span class="institution">Elige cualquier puesto libre y trabaja el día que quieras.</span>
+                        <span>Elige cualquier puesto libre y trabaja el día que quieras.</span>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
+                <div>
+                    
+                    <div>
                         <strong>Oficina privada</strong>
-                        <span class="institution">Un espacio cerrado para tu equipo, con llave y mobiliario
+                        <span>Un espacio cerrado para tu equipo, con llave y mobiliario
                             incluido.</span>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
+                <div>
+                    <div>
                         <strong>Salas de reunión</strong>
-                        <span class="institution">Resérvalas por horas, con pantalla y videollamada listas.</span>
+                        <span>Resérvalas por horas, con pantalla y videollamada listas.</span>
                     </div>
                 </div>
             </div>
 
         </section>
 
-        <section id="preguntas">
+        <section id="faq">
             <h2>Preguntas frecuentes</h2>
-            <div class="skills-container">
+            <div>
                 <details>
                     <summary>
-                        <span class="summary-title">
-                            <i class="bi bi-unity"></i>¿Puedo visitar antes de pagar?
+                        <span>
+                            ¿Puedo visitar antes de pagar?
                         </span>
                     </summary>
                     <ul>
@@ -96,8 +96,8 @@
 
                 <details>
                     <summary>
-                        <span class="summary-title">
-                            <i class="bi bi-unity"></i>¿Qué incluye la membresía?
+                        <span>
+                            ¿Qué incluye la membresía?
                         </span>
                     </summary>
                     <ul>
@@ -108,8 +108,8 @@
 
                 <details>
                     <summary>
-                        <span class="summary-title">
-                            <i class="bi bi-unity"></i>¿Puedo cambiar de plan?
+                        <span>
+                            ¿Puedo cambiar de plan?
                         </span>
                     </summary>
                     <ul>
@@ -123,37 +123,38 @@
                 <p>Suscríbete a nuestro boletín y recibe eventos,
                     promociones y novedades de la comunidad.</p>
 
-                <form class="contact-box" action="mailto:samuelperez200417@gmail.com" method="POST"
-                    enctype="text/plain">
+                <form action="#faq">
 
-                    <input type="email" name="correo" placeholder="tucorreo@ejemplo.com" required>
-                    <button type="submit" class="btn-primary">
-                        Suscribirme <i class="bi bi-send-fill"></i>
+                    <label for="correo" class="form-label">Correo electrónico *</label>
+                    <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required
+                        placeholder="tucorreo@ejemplo.com">
+                    <button type="submit">
+                        Suscribirme
                     </button>
                 </form>
             </div>
 
         </section>
 
-        <section id="opiniones">
+        <section id="testimonials">
             <h2>Lo que dice nuestra comunidad</h2>
-            <div class="about-grid">
+            <div>
                 <div class="opinion1">
-                    <div class="about-icon"><i class="bi bi-joystick"></i></div>
+                    
                     <h3>Laura Mejía</h3>
                     <p>Diseñadora freelance</p>
                     <p>Desde que trabajo en Altura soy el doble de
                         productiva. Y el café es buenísimo.</p>
                 </div>
                 <div class="opinion2">
-                    <div class="about-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                    
                     <h3>Andrés Cardona</h3>
                     <p>CEO de una startup</p>
                     <p>Pasamos de tres a doce personas sin cambiar de
                         oficina. Crecieron con nosotros.</p>
                 </div>
                 <div class="opinion3">
-                    <div class="about-icon"><i class="bi bi-laptop"></i></div>
+                    
                     <h3>Sofía Rendón</h3>
                     <p>Desarrolladora remota</p>
                     <p>Encontré una comunidad increíble. Ya no
@@ -165,10 +166,10 @@
 
     <footer>
         <p>&copy; 2026 Altura Cowork. Todos los derechos reservados. </p>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#espacios">Espacios</a>
-        <a href="#opiniones">Opiniones</a>
-        <a href="#inicio">Volver arriba ↑</a>
+        <a href="#about">Nosotros</a>
+        <a href="#spaces">Espacios</a>
+        <a href="#testimonials">Opiniones</a>
+        <a href="#home">Volver arriba ↑</a>
     </footer>
 </body>
 
