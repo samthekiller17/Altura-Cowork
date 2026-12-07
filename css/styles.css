@@ -1,0 +1,17 @@
+/* ==========================================================================
+   1. TOKENS
+   ========================================================================== */
+:root {
+    --color-bg: #0F1720;
+    --color-surface: #1A2535;
+    --color-footer: #131D2A;
+    --color-accent: #FFB347;
+    --color-text: #FFFFFF;
+    --color-muted: #94A3B8;
+    --color-on-accent: #0F1720;
+    --color-error: #FF6B6B;
+
+    --font-main: "Poppins", sans-serif;
+    --radius-pill: 999px;
+    --radius-card: 20px;
+}
