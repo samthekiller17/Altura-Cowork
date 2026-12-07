@@ -30,3 +30,144 @@ body {
     color: var(--color-text);
     line-height: 1.6;
 }
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================================================
+   HEADER Y NAVEGACIÓN
+   ========================================================================== */
+
+.site-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--color-bg);
+    border-bottom: 1px solid var(--color-surface);
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.logo-tag {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-accent);
+}
+
+
+.menu-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 1.25rem;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.menu-button:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.menu-button:active {
+    transform: scale(0.97);
+}
+
+
+.menu-toggle:focus-visible + .menu-button {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+
+.main-nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 0.5rem;
+}
+
+.menu-toggle:checked ~ .main-nav {
+    display: flex;
+}
+
+.main-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 0.5rem;
+    font-size: 0.9375rem;
+    color: var(--color-muted);
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: var(--color-accent);
+}
+
+.main-nav a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+.main-nav a:active {
+    color: var(--color-text);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+
+   
+
+
+@media (min-width: 768px) {
+    .site-header {
+        flex-wrap: nowrap;
+        padding: 1rem 2rem;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        padding-top: 0;
+        gap: 1.5rem;
+    }
+
+    .main-nav a {
+        padding: 0 0.25rem;
+    }
+}
