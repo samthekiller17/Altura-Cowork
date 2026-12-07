@@ -6,11 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Simulacro AlturaCowork">
     <title>AlturaCowork</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <header id="home">
-        <p>Altura <span>Cowork</span></p>
+    <header id="home" class="site-header">
+        <p class="logo">Altura <span class="logo-tag">Cowork</span></p>
         <nav aria-label="Navegacion principal">
             <a href="#home">Inicio</a>
             <a href="#about">Nosotros</a>
@@ -23,8 +27,8 @@
 
     <main>
 
-        <section>
-            <h1>Espacios que impulsan tu forma de trabajar</h1>
+        <section class="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title" class="hero-title"><span>Espacios que impulsan</span>tu forma de trabajar</h1>
             <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
                 sin preocuparse por nada más.</p>
             <form class="signup-form" action="#faq">
@@ -41,8 +45,9 @@
             <h2>Un lugar pensado para concentrarte y conectar</h2>
             <p>Tenemos tres sedes en El Poblado, Laureles y Envigado con internet de fibra, café de
                 origen y comunidad. Llegas con tu portátil y nosotros nos encargamos del resto.</p>
-            <a href="#espacios">Ver espacios →</a>
-            <img src="assets/img/Oficinaoficial.png" alt="Oficina con computadores y sillas">
+            <a href="#spaces">Ver espacios →</a>
+            <img src="assets/img/Oficinaoficial.png" alt="Personas trabajando en un espacio de coworking" width="600"
+                height="400" loading="lazy">
         </section>
 
         <section id="spaces">
@@ -50,36 +55,54 @@
             <h2>Planes para cada etapa de tu equipo</h2>
             <p>Freelancers, startups y equipos remotos ya trabajan con nosotros todos los días.</p>
 
-            <div>
-                <div>
-                    <div>
-                        <strong>Escritorio flexible</strong>
-                        <span>Elige cualquier puesto libre y trabaja el día que quieras.</span>
-                    </div>
-                </div>
+            <ul class="space-list">
+                <li class="space-card">
+                    <span class="space-icon" aria-hidden="true">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="14" x="2" y="3" rx="2" />
+                            <line x1="8" x2="16" y1="21" y2="21" />
+                            <line x1="12" x2="12" y1="17" y2="21" />
+                        </svg>
+                    </span>
+                    <h3>Escritorio flexible</h3>
+                    <p>Elige cualquier puesto libre y trabaja el día que quieras.</p>
+                </li>
+                <li class="space-card">
+                    <span class="space-icon" aria-hidden="true">
+                        <!-- Lucide: key -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4" />
+                            <path d="m21 2-9.6 9.6" />
+                            <circle cx="7.5" cy="15.5" r="5.5" />
+                        </svg>
+                    </span>
+                    <h3>Oficina privada</h3>
+                    <p>Un espacio cerrado para tu equipo, con llave y mobiliario incluido.</p>
+                </li>
 
-                <div>
-
-                    <div>
-                        <strong>Oficina privada</strong>
-                        <span>Un espacio cerrado para tu equipo, con llave y mobiliario
-                            incluido.</span>
-                    </div>
-                </div>
-
-                <div>
-                    <div>
-                        <strong>Salas de reunión</strong>
-                        <span>Resérvalas por horas, con pantalla y videollamada listas.</span>
-                    </div>
-                </div>
-            </div>
+                <li class="space-card">
+                    <span class="space-icon" aria-hidden="true">
+                        <!-- Lucide: users -->
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </span>
+                    <h3>Salas de reunión</h3>
+                    <p>Resérvalas por horas, con pantalla y videollamada listas.</p>
+                </li>
+            </ul>
 
         </section>
 
         <section id="faq">
             <h2>Preguntas frecuentes</h2>
-            <div>
+            <div class="faq-list">
                 <details>
                     <summary>
                         <span>
@@ -99,8 +122,8 @@
                         </span>
                     </summary>
                     <ul>
-                        <li>Sí. Reserva una visita gratis y trabaja un día completo
-                            con nosotros.</li>
+                        <li>Internet, café, impresión básica, lockers y acceso a
+                            eventos de la comunidad.</li>
                     </ul>
                 </details>
 
@@ -122,8 +145,8 @@
                     promociones y novedades de la comunidad.</p>
 
                 <form class="signup-form" action="#faq">
-                    <label for="hero-email" class="visually-hidden">Correo electrónico</label>
-                    <input id="hero-email" type="email" name="email" placeholder="tucorreo@ejemplo.com"
+                    <label for="faq-email" class="visually-hidden">Correo electrónico</label>
+                    <input id="faq-email" type="email" name="email" placeholder="tucorreo@ejemplo.com"
                         autocomplete="email" required>
                     <button type="submit" class="btn-primary">Suscribirme</button>
                 </form>
@@ -185,7 +208,7 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Altura Cowork. Todos los derechos reservados. </p>
         <a href="#about">Nosotros</a>
         <a href="#spaces">Espacios</a>
