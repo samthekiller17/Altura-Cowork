@@ -154,6 +154,25 @@ ul {
     padding: 4rem 1.25rem;
 }
 
+.hero-title {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.hero-title span{
+    display: block;
+    color: var(--color-accent);
+}
+
+.hero p {
+    max-width: 36rem;
+    margin-top: 1rem;
+    color: var(--color-muted);
+}
+
+
+
 @media (min-width: 768px) {
     .site-header {
         flex-wrap: nowrap;
