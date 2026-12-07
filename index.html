@@ -10,8 +10,8 @@
 
 <body>
     <header id="home">
-        <p>Altura cowork</p>
-        <nav>
+        <p>Altura <span>Cowork</span></p>
+        <nav aria-label="Navegacion principal">
             <a href="#home">Inicio</a>
             <a href="#about">Nosotros</a>
             <a href="#spaces">Espacios</a>
@@ -27,13 +27,11 @@
             <h1>Espacios que impulsan tu forma de trabajar</h1>
             <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca
                 sin preocuparse por nada más.</p>
-            <form action="#faq">
-                <label for="correo" class="form-label">Correo electrónico *</label>
-                <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required
-                    placeholder="tucorreo@ejemplo.com">
-                <button type="submit">
-                    Reservar visita
-                </button>
+            <form class="signup-form" action="#faq">
+                <label for="hero-email" class="visually-hidden">Correo electrónico</label>
+                <input id="hero-email" type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email"
+                    required>
+                <button type="submit" class="btn-primary">Reservar visita</button>
             </form>
 
         </section>
@@ -61,7 +59,7 @@
                 </div>
 
                 <div>
-                    
+
                     <div>
                         <strong>Oficina privada</strong>
                         <span>Un espacio cerrado para tu equipo, con llave y mobiliario
@@ -123,14 +121,11 @@
                 <p>Suscríbete a nuestro boletín y recibe eventos,
                     promociones y novedades de la comunidad.</p>
 
-                <form action="#faq">
-
-                    <label for="correo" class="form-label">Correo electrónico *</label>
-                    <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required
-                        placeholder="tucorreo@ejemplo.com">
-                    <button type="submit">
-                        Suscribirme
-                    </button>
+                <form class="signup-form" action="#faq">
+                    <label for="hero-email" class="visually-hidden">Correo electrónico</label>
+                    <input id="hero-email" type="email" name="email" placeholder="tucorreo@ejemplo.com"
+                        autocomplete="email" required>
+                    <button type="submit" class="btn-primary">Suscribirme</button>
                 </form>
             </div>
 
@@ -139,28 +134,54 @@
         <section id="testimonials">
             <h2>Lo que dice nuestra comunidad</h2>
             <div>
-                <div class="opinion1">
-                    
-                    <h3>Laura Mejía</h3>
-                    <p>Diseñadora freelance</p>
-                    <p>Desde que trabajo en Altura soy el doble de
-                        productiva. Y el café es buenísimo.</p>
-                </div>
-                <div class="opinion2">
-                    
-                    <h3>Andrés Cardona</h3>
-                    <p>CEO de una startup</p>
-                    <p>Pasamos de tres a doce personas sin cambiar de
-                        oficina. Crecieron con nosotros.</p>
-                </div>
-                <div class="opinion3">
-                    
-                    <h3>Sofía Rendón</h3>
-                    <p>Desarrolladora remota</p>
-                    <p>Encontré una comunidad increíble. Ya no
-                        trabajo sola desde la casa.</p>
-                </div>
+
+                <article class="testimonial-card" id="testimonial-1">
+                    <figure>
+                        <blockquote>
+                            <p>Desde que trabajo en Altura soy el doble de productiva. Y el café es buenísimo.</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar" aria-hidden="true">LM</span>
+                            <strong>Laura Mejía</strong>
+                            <span>Diseñadora freelance</span>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-2">
+                    <figure>
+                        <blockquote>
+                            <p>Pasamos de tres a doce personas sin cambiar de
+                                oficina. Crecieron con nosotros.</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar" aria-hidden="true">AC</span>
+                            <strong>Andrés Cardona</strong>
+                            <span>CEO de una startup</span>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="testimonial-card" id="testimonial-3">
+                    <figure>
+                        <blockquote>
+                            <p>Encontré una comunidad increíble. Ya no
+                                trabajo sola desde la casa.</p>
+                        </blockquote>
+                        <figcaption>
+                            <span class="avatar" aria-hidden="true">SR</span>
+                            <strong>Sofía Rendón</strong>
+                            <span>Desarrolladora remota</span>
+                        </figcaption>
+                    </figure>
+                </article>
+
             </div>
+            <nav class="carousel-dots" aria-label="Indicadores de opiniones">
+                <a href="#testimonial-1" aria-label="Opinión 1">1</a>
+                <a href="#testimonial-2" aria-label="Opinión 2">2</a>
+                <a href="#testimonial-3" aria-label="Opinión 3">3</a>
+            </nav>
         </section>
     </main>
 
