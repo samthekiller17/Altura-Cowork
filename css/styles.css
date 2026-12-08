@@ -184,7 +184,7 @@ ul {
    ========================================================================== */
 .signup-form {
     display: flex;
-    flex-direction: column;   /* móvil: input y botón apilados */
+    flex-direction: column;
     gap: 0.75rem;
     width: 100%;
     max-width: 32rem;
@@ -193,7 +193,7 @@ ul {
 
 .signup-form input {
     width: 100%;
-    min-height: 44px;         /* área táctil mínima */
+    min-height: 44px;
     padding: 0 1.25rem;
     border: 1px solid var(--color-muted);
     border-radius: var(--radius-pill);
@@ -218,7 +218,6 @@ ul {
     border-color: var(--color-accent);
 }
 
-/* Correo inválido: solo se activa cuando el usuario ya escribió algo */
 .signup-form input:invalid:not(:placeholder-shown) {
     border-color: var(--color-error);
 }
@@ -227,7 +226,7 @@ ul {
     outline-color: var(--color-error);
 }
 
-/* Mensaje de error: oculto hasta que el input sea inválido */
+
 .form-error {
     display: none;
     color: var(--color-error);
@@ -239,7 +238,7 @@ ul {
     display: block;
 }
 
-/* Botón principal */
+
 .btn-primary {
     min-height: 44px;
     padding: 0 1.5rem;
@@ -268,6 +267,25 @@ ul {
     transform: scale(0.97);
 }
 
+
+/* ==========================================================================
+   NOSOTROS
+   ========================================================================== */
+.about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem;
+}
+
+.about-image {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-card);
+}
 
 @media (min-width: 768px) {
     .site-header {
@@ -306,6 +324,12 @@ ul {
     }
 
     .form-error {
-        flex-basis: 100%;     /* el error ocupa su propia línea debajo */
+        flex-basis: 100%;
+    }
+
+     .about {
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        padding: 5rem 2rem;
     }
 }
