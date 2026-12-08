@@ -14,19 +14,19 @@
 
 <body>
     <header class="site-header" id="home">
-    <p class="logo">Altura <span class="logo-tag">Cowork</span></p>
+        <p class="logo">Altura <span class="logo-tag">Cowork</span></p>
 
-    <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden">
-    <label for="menu-toggle" class="menu-button">☰ Menú</label>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden">
+        <label for="menu-toggle" class="menu-button">☰ Menú</label>
 
-    <nav class="main-nav" aria-label="Navegación principal">
-        <a href="#home">Inicio</a>
-        <a href="#about">Nosotros</a>
-        <a href="#spaces">Espacios</a>
-        <a href="#faq">Preguntas</a>
-        <a href="#testimonials">Opiniones</a>
-    </nav>
-</header>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#home">Inicio</a>
+            <a href="#about">Nosotros</a>
+            <a href="#spaces">Espacios</a>
+            <a href="#faq">Preguntas</a>
+            <a href="#testimonials">Opiniones</a>
+        </nav>
+    </header>
 
     <main>
 
@@ -37,8 +37,9 @@
             <form class="signup-form" action="#faq">
                 <label for="hero-email" class="visually-hidden">Correo electrónico</label>
                 <input id="hero-email" type="email" name="email" placeholder="tucorreo@ejemplo.com" autocomplete="email"
-                    required>
+                    required aria-describedby="hero-email-error">
                 <button type="submit" class="btn-primary">Reservar visita</button>
+                <p class="form-error" id="hero-email-error">Escribe un correo válido, por ejemplo nombre@dominio.com</p>
             </form>
 
         </section>

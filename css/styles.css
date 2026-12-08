@@ -171,6 +171,94 @@ ul {
     color: var(--color-muted);
 }
 
+/* ==========================================================================
+   FORMULARIOS Y BOTONES
+   ========================================================================== */
+.signup-form {
+    display: flex;
+    flex-direction: column;   /* móvil: input y botón apilados */
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 32rem;
+    margin-top: 1.5rem;
+}
+
+.signup-form input {
+    width: 100%;
+    min-height: 44px;         /* área táctil mínima */
+    padding: 0 1.25rem;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    background-color: transparent;
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 0.9375rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-form input::placeholder {
+    color: var(--color-muted);
+}
+
+.signup-form input:hover {
+    border-color: var(--color-accent);
+}
+
+.signup-form input:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-color: var(--color-accent);
+}
+
+/* Correo inválido: solo se activa cuando el usuario ya escribió algo */
+.signup-form input:invalid:not(:placeholder-shown) {
+    border-color: var(--color-error);
+}
+
+.signup-form input:invalid:not(:placeholder-shown):focus-visible {
+    outline-color: var(--color-error);
+}
+
+/* Mensaje de error: oculto hasta que el input sea inválido */
+.form-error {
+    display: none;
+    color: var(--color-error);
+    font-size: 0.875rem;
+    text-align: left;
+}
+
+.signup-form input:invalid:not(:placeholder-shown) ~ .form-error {
+    display: block;
+}
+
+/* Botón principal */
+.btn-primary {
+    min-height: 44px;
+    padding: 0 1.5rem;
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+    background-color: #ffc271;
+    border-color: #ffc271;
+}
+
+.btn-primary:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
 
 
 @media (min-width: 768px) {
@@ -193,5 +281,23 @@ ul {
 
     .main-nav a {
         padding: 0 0.25rem;
+    }
+
+    .signup-form {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .signup-form input {
+        flex: 1 1 14rem;
+        width: auto;
+    }
+
+    .btn-primary {
+        flex: 0 0 auto;
+    }
+
+    .form-error {
+        flex-basis: 100%;     /* el error ocupa su propia línea debajo */
     }
 }
