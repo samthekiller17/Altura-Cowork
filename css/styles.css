@@ -152,6 +152,14 @@ ul {
     align-items: center;
     text-align: center;
     padding: 4rem 1.25rem;
+
+    background-color: var(--color-bg);
+    background-image: radial-gradient(
+        ellipse at 50% 35%,
+        rgba(255, 179, 71, 0.25) 0%,
+        rgba(255, 179, 71, 0.08) 35%,
+        transparent 70%
+    );
 }
 
 .hero-title {
